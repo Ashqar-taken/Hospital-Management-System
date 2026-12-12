@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:
-# Name:
-# Date:
+### Reg No: 212224240018
+### Name: Ashqar Ahamed S T
+### Date: 5.12.2026
 
 
 # AIM:
@@ -42,6 +42,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1137" height="936" alt="UseCase" src="https://github.com/user-attachments/assets/2dd6ba4f-3fd5-492f-b1b4-8f2f3cac61a4" />
 
 
 
@@ -60,6 +61,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1232" height="938" alt="Class" src="https://github.com/user-attachments/assets/c853a371-67bf-4ea6-a472-41d870bb2348" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -68,6 +70,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="867" height="743" alt="Communication" src="https://github.com/user-attachments/assets/42eb68c4-9d01-43ff-b5d6-7cd5c45100b8" />
 
 
 
@@ -79,6 +82,8 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
+
+<img width="1205" height="958" alt="Package" src="https://github.com/user-attachments/assets/b44b3bb9-e66e-4635-a8f5-0839ad089080" />
 
 
 
@@ -99,6 +104,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="928" height="972" alt="Activity" src="https://github.com/user-attachments/assets/ea7b37c3-43bf-492c-a8b6-efdc3031849a" />
 
 
 
@@ -120,6 +126,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="925" height="772" alt="Sequence" src="https://github.com/user-attachments/assets/73ff912b-5766-4812-8ea6-a540499eae02" />
 
 
 
